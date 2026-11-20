@@ -22,3 +22,9 @@
 footer{background:#253e2c}footer strong{font-size:2.3rem}
 @media(max-width:750px){.hero{grid-template-columns:1fr;grid-template-rows:75px auto auto;min-height:0;padding:0 20px 50px}.hero nav{grid-row:1}.heroText{grid-column:1;grid-row:2;padding:65px 0 35px}.hero h1{font-size:clamp(4.5rem,15vw,7rem)}.heroPhoto{grid-column:1;grid-row:3;width:min(560px,100%);height:570px;max-height:none;margin:auto}.floral-one{width:200px;left:-100px}.floral-two{width:190px;right:-100px;bottom:-85px}.hero nav div{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}.hero nav a{margin:0;font-size:.55rem}.hero nav .logo{margin-right:20px}.hero nav{gap:12px}.hero nav .logo{white-space:nowrap}}
 @media(max-width:480px){.hero{padding:0 16px 40px}.hero nav div{gap:8px}.hero nav a{font-size:.5rem}.hero nav .logo{font-size:1.35rem;margin-right:5px}.heroText{padding:55px 0 30px}.hero h1{font-size:clamp(4rem,16vw,5.5rem)}.heroPhoto{height:465px}.floral-one{width:170px}.heroButton{font-size:.6rem}}
+
+/* RSVP: pulsante accessibile e ottimizzato per smartphone */
+.rsvp-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;padding:15px 24px;background:#627c58;color:#fff;text-decoration:none;font-size:.82rem;font-weight:600;letter-spacing:.08em;border-radius:4px;line-height:1.35;text-align:center;max-width:100%}
+.rsvp-button:hover,.rsvp-button:focus-visible{background:#496244;color:#fff}
+.rsvp-button:focus-visible{outline:3px solid #253e2c;outline-offset:4px}
+@media(max-width:480px){.rsvp{padding:80px 20px}.rsvp-button{display:flex;width:100%;max-width:360px;margin:22px auto 0;padding:17px 12px;font-size:.82rem;letter-spacing:.04em}.hero nav a{font-size:.62rem;letter-spacing:0}}
