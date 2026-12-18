@@ -1,0 +1,37 @@
+/* Doppia impaginazione: due pagine da partecipazione affiancate.
+   Su smartphone la composizione diventa un'unica pagina verticale. */
+.invitation{width:min(calc(100% - 56px),1000px);margin:28px auto;background:transparent;border-radius:0;box-shadow:none;overflow:visible;}
+.spread-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 24px;margin-bottom:18px;border:1px solid #d6ddce;border-radius:12px;background:var(--paper);}
+.spread-nav .logo{font:400 2.2rem/1 var(--script);white-space:nowrap;letter-spacing:0;}
+.spread-nav a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-size:.81rem;line-height:1.3;}
+.spread-nav div{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:0 20px;}
+.spread-nav a:not(.logo):hover{text-decoration:underline;}
+.spread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start;}
+.invitation-page{background:var(--paper);border-radius:20px;overflow:hidden;min-width:0;box-shadow:0 6px 26px #253e2c14;}
+.page-left .heroText{padding-top:27px;}
+.page-left .hero h1{font-size:clamp(3.1rem,6.2vw,4.7rem);margin-bottom:20px;}
+.page-left .heroPhoto img{width:100%;height:auto;}
+.page-right #giornata{padding-top:51px;border-top:0;}
+.page-right .timeline{margin-top:30px;}
+.spread-photo{position:relative;margin:0;background:var(--sage-light);}
+.spread-photo img{width:100%;height:auto;object-fit:initial;display:block;}
+.spread-photo::before,.spread-photo::after{content:"";position:absolute;left:0;right:0;height:18px;pointer-events:none;}
+.spread-photo::before{top:-1px;background:var(--white);clip-path:polygon(0 0,100% 0,100% 55%,94% 30%,88% 61%,81% 45%,74% 77%,67% 39%,60% 66%,53% 37%,45% 68%,38% 42%,32% 58%,25% 19%,18% 55%,11% 35%,5% 70%,0 45%);}
+.spread-photo::after{bottom:-1px;background:var(--paper);clip-path:polygon(0 42%,6% 25%,12% 52%,17% 12%,24% 38%,31% 18%,39% 57%,46% 32%,53% 46%,59% 10%,66% 40%,72% 21%,79% 49%,85% 22%,92% 43%,100% 20%,100% 100%,0 100%);}
+.invitation-page .section,.invitation-page .rsvp{padding-inline:clamp(24px,3vw,42px);}
+.page-right #foto{background:var(--sage-light);}
+.invitation>footer{margin-top:22px;border-radius:16px;}
+@media(max-width:750px){
+  body{background:var(--paper);}
+  .invitation{width:100%;margin:0;}
+  .spread-nav{margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 16px;gap:10px;}
+  .spread-nav .logo{font-size:1.75rem;}
+  .spread-nav div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));flex:1;max-width:400px;gap:0 5px;}
+  .spread-nav a{font-size:.73rem;white-space:nowrap;}
+  .spread{display:block;}
+  .invitation-page{border-radius:0;box-shadow:none;}
+  .page-left .hero h1{font-size:clamp(3.35rem,11.5vw,5.6rem);}
+  .invitation>footer{margin:0;border-radius:0;}
+  .page-right #giornata{border-top:1px solid var(--line);padding-top:45px;}
+}
+@media(max-width:360px){.spread-nav a{font-size:.66rem;}.spread-nav{padding-inline:13px;}}
