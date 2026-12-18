@@ -28,3 +28,78 @@ footer{background:#253e2c}footer strong{font-size:2.3rem}
 .rsvp-button:hover,.rsvp-button:focus-visible{background:#496244;color:#fff}
 .rsvp-button:focus-visible{outline:3px solid #253e2c;outline-offset:4px}
 @media(max-width:480px){.rsvp{padding:80px 20px}.rsvp-button{display:flex;width:100%;max-width:360px;margin:22px auto 0;padding:17px 12px;font-size:.82rem;letter-spacing:.04em}.hero nav a{font-size:.62rem;letter-spacing:0}}
+
+
+/* Rifiniture botaniche — senza modificare fotografie e struttura. */
+.heroButton,.venue a,.rsvp-button {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:52px; max-width:100%; padding:14px 24px;
+  border:1px solid #536a4b; border-radius:6px; background:#536a4b;
+  color:#fff; font-size:.78rem; font-weight:600; line-height:1.4;
+  letter-spacing:.045em; text-align:center; text-decoration:none;
+  transition:background .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.heroButton:hover,.venue a:hover,.rsvp-button:hover {
+  background:#40563a; color:#fff; box-shadow:0 4px 12px #253e2c18;
+}
+.heroButton:focus-visible,.venue a:focus-visible,.rsvp-button:focus-visible,.hero nav a:focus-visible {
+  outline:2px solid #253e2c; outline-offset:4px;
+}
+.hero nav a:not(.logo) {font-size:.76rem; letter-spacing:.06em; text-underline-offset:6px;}
+.hero nav a:not(.logo):hover {text-decoration:underline;}
+.clock {width:min(100%,660px); margin:24px auto 0; gap:0;}
+.clock>div {flex:1; min-width:0;}
+.clock>div+div {border-left:1px solid #aebba24d;}
+.clock span {font-size:.66rem; letter-spacing:.09em;}
+.timeline article {grid-template-columns:64px minmax(0,1fr); align-items:start;}
+.timeline article>b {
+  display:grid; place-items:center; width:38px; height:38px;
+  border:1px solid #b8c5ae; border-radius:50%;
+  font-size:.75rem; font-weight:500; color:#536a4b;
+}
+.cards {gap:16px; border-top:0;}
+.cards article {
+  border:1px solid #d9ded1; background:#fffdf8; border-radius:8px;
+  padding:28px; min-width:0;
+}
+.cards article>b {display:none;}
+.cards h3 {margin:0 0 12px;}
+.cards p,.timeline p {line-height:1.65;}
+.rsvp p {max-width:38rem; margin-inline:auto;}
+.rsvp-floral {pointer-events:none; opacity:.5;}
+#foto {border-top:1px solid #d9ded1;}
+#foto:before {
+  content:""; position:absolute; width:260px; height:260px;
+  left:-86px; bottom:-85px; opacity:.43; pointer-events:none;
+  background:url("images/fiori-primavera.svg") center/contain no-repeat;
+  transform:rotate(15deg);
+}
+#foto .rsvp-button {position:relative;}
+footer a {display:inline-flex; align-items:center; min-height:44px;}
+footer a:hover {text-decoration:underline; text-underline-offset:4px;}
+@media(max-width:750px) {
+  .hero {grid-template-rows:auto auto auto;}
+  .hero nav {align-items:center; min-height:88px; padding:8px 0;}
+  .hero nav .logo {margin-right:0; flex-shrink:0;}
+  .hero nav div {
+    flex:1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:0 5px; max-width:420px; align-items:center;
+  }
+  .hero nav a:not(.logo) {
+    display:flex; align-items:center; justify-content:center; min-height:44px;
+    margin:0; font-size:.7rem; letter-spacing:0; white-space:nowrap; text-align:center;
+  }
+  .cards {gap:12px;}
+  .cards article {border:1px solid #d9ded1; padding:22px;}
+}
+@media(max-width:480px) {
+  .heroButton,.venue a,.rsvp-button {display:flex; width:100%; max-width:360px; margin-inline:auto; padding-inline:12px;}
+  .clock span {font-size:.59rem; letter-spacing:.04em;}
+  .timeline article {grid-template-columns:48px minmax(0,1fr);}
+  .timeline article>b {width:32px;height:32px;}
+  #foto:before {width:170px;height:170px;left:-65px;bottom:-60px;opacity:.3;}
+}
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto;}
+  .heroButton,.venue a,.rsvp-button {transition:none;}
+}
